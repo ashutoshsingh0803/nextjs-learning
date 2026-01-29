@@ -1,17 +1,54 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## Prerequisites for First-Time Users
+
+Before building a Next.js app, ensure you have the following tools installed:
+
+1. **Node.js** (v18.17 or later)
+   - Download from [nodejs.org](https://nodejs.org)
+   - Verify installation: `node --version` and `npm --version`
+
+2. **npm** (comes with Node.js)
+   - Package manager for installing dependencies
+
+3. **Git** (optional but recommended)
+   - Download from [git-scm.com](https://git-scm.com)
+   - Useful for version control
+
+4. **Code Editor** (recommended: VS Code)
+   - Download from [code.visualstudio.com](https://code.visualstudio.com)
+
+## Creating a New Next.js App
+
+To create a new Next.js application from scratch, run:
+
+```bash
+npx create-next-app@latest my-app
+cd my-app
+```
+
+You'll be prompted to configure:
+- TypeScript (recommended)
+- ESLint
+- Tailwind CSS
+- App Router
+- Source directory (src/)
+- Import alias (@/)
+
+Or use this command for a quick setup with recommended defaults:
+
+```bash
+npx create-next-app@latest my-app --typescript --tailwind --eslint --src-dir
+```
+
+## Getting Started with This Project
 
 First, run the development server:
 
 ```bash
 npm run dev
 # or
-yarn dev
-# or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
